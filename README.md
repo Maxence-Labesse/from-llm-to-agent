@@ -24,7 +24,7 @@ cd step00 && python agent.py
 |-----------|-------|--------------------------------------|--------|
 | `step00/` | 0     | L'objet LLM — un seul appel API      | ✅     |
 | `step01/` | 1     | Le Host — boucle de chat             | ✅     |
-| `step02/` | 2     | L'Agent — tool-use (boucle ReAct)    | ⬜     |
+| `step02/` | 2     | L'Agent — tool-use (boucle ReAct)    | ✅     |
 | `step03/` | 3     | MCP — outil externalisé (host+serveur)| ⬜    |
 | `step04/` | 4     | Mémoire — persistance fichier        | ⬜     |
 | `step05/` | 5     | RAG — base de connaissances          | ⬜     |
