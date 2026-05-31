@@ -23,14 +23,15 @@ cd step00 && python agent.py
 | Dossier   | Étape | Techno / objet                       | Statut |
 |-----------|-------|--------------------------------------|--------|
 | `step00/` | 0     | L'objet LLM — un seul appel API      | ✅     |
-| `step01/` | 1     | Le Host — boucle de chat             | ⬜     |
+| `step01/` | 1     | Le Host — boucle de chat             | ✅     |
 | `step02/` | 2     | L'Agent — tool-use (boucle ReAct)    | ⬜     |
 | `step03/` | 3     | MCP — outil externalisé (host+serveur)| ⬜    |
 | `step04/` | 4     | Mémoire — persistance fichier        | ⬜     |
 | `step05/` | 5     | RAG — base de connaissances          | ⬜     |
 | `step06/` | 6     | Heartbeat — proactivité (cron)       | ⬜     |
-| `step07/` | 7     | Persona / Skills + garde-fous        | ⬜     |
-| `step08/` | 8     | Multi-agent / orchestration (horizon)| ⬜     |
+| `step07/` | 7     | Sécurité — injection, exfiltration, défenses | ⬜ |
+| `step08/` | 8     | Persona / Skills                     | ⬜     |
+| `step09/` | 9     | Multi-agent / orchestration (horizon)| ⬜     |
 
 Dossiers zéro-paddés (`step00`, `step01`, …) pour que l'ordre alphabétique suive
 l'ordre des étapes. Chaque étape part d'une copie de la précédente + un organe en plus.
